@@ -3,7 +3,7 @@ slug: cooks-pest-control
 title: >-
   Looking for Cook's Pest Control in El Dorado, KS? Here's What Local Homeowners
   Should Know
-status: scheduled
+status: published
 publishDate: '2026-11-24'
 scheduledDate: '2026-11-24'
 excerpt: >-
