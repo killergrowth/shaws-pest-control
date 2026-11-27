@@ -1,7 +1,7 @@
 ---
 slug: german-cockroach-pest-control
 title: Why German Cockroaches Keep Coming Back (And What Actually Stops Them)
-status: scheduled
+status: published
 publishDate: '2026-11-27'
 scheduledDate: '2026-11-27'
 excerpt: >-
