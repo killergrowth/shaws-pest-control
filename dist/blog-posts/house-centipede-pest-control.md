@@ -3,7 +3,7 @@ slug: house-centipede-pest-control
 title: >-
   House Centipedes in Your El Dorado Home: What They Mean and What to Do About
   Them
-status: scheduled
+status: published
 publishDate: '2026-12-01'
 scheduledDate: '2026-12-01'
 excerpt: >-
