@@ -3,7 +3,7 @@ slug: clark-pest-control
 title: >-
   Who Is Clark Pest Control — And Why El Dorado Homeowners Keep Searching for
   Them
-status: scheduled
+status: published
 publishDate: '2026-12-04'
 scheduledDate: '2026-12-04'
 excerpt: >-
